@@ -17,41 +17,68 @@
 </div
 
 - 基于YOLOv8模型进行目标识别
-<center class="center">
-  <!-- 标签相关图 -->
-  <div style="display: inline-block; text-align: center; margin: 5px;">
-    <img src="runs/detect/train4/labels_correlogram.jpg" width="210"/>
-    <p><strong>labels_correlogram</strong></p>
-  </div>
 
-  <!-- 标签分布图 -->
-  <div style="display: inline-block; text-align: center; margin: 5px;">
-    <img src="runs/detect/train4/labels.jpg" width="210"/>
-    <p><strong>labels</strong></p>
-  </div>
-</center>
+<table align="center" style="border: none; border-collapse: collapse; border-spacing: 20px 0; margin-left: auto; margin-right: auto;">
+  <tr>
+    <!-- 图片 1: labels_correlogram -->
+    <td style="border: none; background: transparent; padding: 0;" align="center" valign="top">
+      <div style="background: #ffffff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; display: inline-block; text-align: center;">
+        <img src="runs/detect/train4/labels_correlogram.jpg" width="210" style="border-radius: 8px; display: block; margin: 0 auto;" alt="labels_correlogram"/>
+        <div style="margin-top: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 600; color: #333;">
+          labels_correlogram
+        </div>
+        <div style="font-size: 12px; color: #888; margin-top: 4px;">标签相关性热图</div>
+      </div>
+    </td>
+    <!-- 图片 2: labels -->
+    <td style="border: none; background: transparent; padding: 0;" align="center" valign="top">
+      <div style="background: #ffffff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; display: inline-block; text-align: center;">
+        <img src="runs/detect/train4/labels.jpg" width="210" style="border-radius: 8px; display: block; margin: 0 auto;" alt="labels"/>
+        <div style="margin-top: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 600; color: #333;">
+          labels
+        </div>
+        <div style="font-size: 12px; color: #888; margin-top: 4px;">标签分布统计</div>
+      </div>
+    </td>
+  </tr>
+</table>
 
 - PyQt5界面，操作简便，支持进度条与样式美化
 - 检测结果可保存，支持多种模型权重切换
-<center class="center">
-  <!-- 示例 1 -->
-  <div style="display: inline-block; text-align: center; margin: 5px;">
-    <img src="runs/detect/train4/train_batch0.jpg" width="210"/>
-    <p><strong>示例 1</strong></p>
-  </div>
-
-  <!-- 示例 2 -->
-  <div style="display: inline-block; text-align: center; margin: 5px;">
-    <img src="runs/detect/train4/train_batch1.jpg" width="210"/>
-    <p><strong>示例 2</strong></p>
-  </div>
-
-  <!-- 示例 3 -->
-  <div style="display: inline-block; text-align: center; margin: 5px;">
-    <img src="runs/detect/train4/train_batch2.jpg" width="210"/>
-    <p><strong>示例 3</strong></p>
-  </div>
-</center>
+<table align="center" style="border: none; border-collapse: collapse; border-spacing: 20px 0;">
+  <tr>
+    <!-- 卡片 1: 示例 1 -->
+    <td style="border: none; background: transparent; padding: 0;" align="center" valign="top">
+      <div style="background: #ffffff; padding: 12px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; display: inline-block; text-align: center; min-width: 220px;">
+        <img src="runs/detect/train4/train_batch0.jpg" width="210" style="border-radius: 8px; display: block; margin: 0 auto;" alt="示例 1"/>
+        <div style="margin-top: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 600; color: #333;">
+          示例 1
+        </div>
+        <div style="font-size: 12px; color: #888; margin-top: 4px;">训练批次 0</div>
+      </div>
+    </td>
+    <!-- 卡片 2: 示例 2 -->
+    <td style="border: none; background: transparent; padding: 0;" align="center" valign="top">
+      <div style="background: #ffffff; padding: 12px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; display: inline-block; text-align: center; min-width: 220px;">
+        <img src="runs/detect/train4/train_batch1.jpg" width="210" style="border-radius: 8px; display: block; margin: 0 auto;" alt="示例 2"/>
+        <div style="margin-top: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 600; color: #333;">
+          示例 2
+        </div>
+        <div style="font-size: 12px; color: #888; margin-top: 4px;">训练批次 1</div>
+      </div>
+    </td>
+    <!-- 卡片 3: 示例 3 -->
+    <td style="border: none; background: transparent; padding: 0;" align="center" valign="top">
+      <div style="background: #ffffff; padding: 12px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; display: inline-block; text-align: center; min-width: 220px;">
+        <img src="runs/detect/train4/train_batch2.jpg" width="210" style="border-radius: 8px; display: block; margin: 0 auto;" alt="示例 3"/>
+        <div style="margin-top: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 600; color: #333;">
+          示例 3
+        </div>
+        <div style="font-size: 12px; color: #888; margin-top: 4px;">训练批次 2</div>
+      </div>
+    </td>
+  </tr>
+</table>
 
 - 支持自定义数据集训练与模型部署
 
