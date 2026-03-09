@@ -17,7 +17,7 @@
 </div
 
 - 基于YOLOv8模型进行目标识别
-<center class="left">
+<center class="center">
   <!-- 标签相关图 -->
   <div style="display: inline-block; text-align: center; margin: 5px;">
     <img src="runs/detect/train4/labels_correlogram.jpg" width="210"/>
@@ -33,7 +33,7 @@
 
 - PyQt5界面，操作简便，支持进度条与样式美化
 - 检测结果可保存，支持多种模型权重切换
-<center class="left">
+<center class="center">
   <!-- 示例 1 -->
   <div style="display: inline-block; text-align: center; margin: 5px;">
     <img src="runs/detect/train4/train_batch0.jpg" width="210"/>
